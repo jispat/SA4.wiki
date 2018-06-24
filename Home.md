@@ -1,1 +1,1 @@
-Welcome to the SA4 wiki!
+This is the sample application using the C#.Net, Web API, MS SQL, Angular 4. 
